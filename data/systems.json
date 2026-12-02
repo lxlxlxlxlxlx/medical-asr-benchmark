@@ -1,0 +1,55 @@
+{
+  "local": {
+    "medasr": {
+      "repository": "google/medasr",
+      "revision": "ae1e4845b4b07479735d93e1e591e566435b7104"
+    },
+    "granite": {
+      "repository": "ibm-granite/granite-speech-5.0-2b",
+      "revision": "981601698173ac1a71fe6838b127d8e54f8cf682"
+    },
+    "qwen-1.7b": {
+      "repository": "Qwen/Qwen3-ASR-1.7B",
+      "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5"
+    },
+    "qwen-0.6b": {
+      "repository": "Qwen/Qwen3-ASR-0.6B",
+      "revision": "5eb144179a02acc5e5ba31e748d22b0cf3e303b0"
+    },
+    "parakeet": {
+      "repository": "nvidia/parakeet-tdt-0.6b-v3",
+      "revision": "541d1f99c6b0c3cd0b11a95167540bb8edefd82b"
+    },
+    "whisper": {
+      "repository": "Systran/faster-whisper-large-v3",
+      "revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478"
+    },
+    "wav2vec2": {
+      "repository": "facebook/wav2vec2-base-960h",
+      "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156"
+    },
+    "nemotron": {
+      "repository": "AtomicChat/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF",
+      "revision": "dbd06c5cad7a2f33c8e06be2fb3ef814dbd9aa59"
+    },
+    "medical-whisper": {
+      "repository": "Na0s/Medical-Whisper-Large-v3",
+      "revision": "9943ad3338e2ffdcdadb193d9e2abc9feeded448"
+    },
+    "whisper-turbo": {
+      "repository": "openai/whisper-large-v3-turbo",
+      "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9"
+    },
+    "vibevoice-asr": {
+      "repository": "microsoft/VibeVoice-ASR-HF",
+      "revision": "f22241c2062b3b25272bf117397e03d73381037a"
+    }
+  },
+  "cloud": {
+    "azure-llm-speech": "Azure fast transcription API 2025-10-15, enhancedMode enabled, task transcribe, en-US, eastus",
+    "mai-transcribe-2": "MAI-Transcribe-2, verbatim, eastus",
+    "gpt-transcribe": "gpt-transcribe",
+    "elevenlabs-v2-medical": "ElevenLabs scribe_v2_medical, no_verbatim=false",
+    "assembly-u3.5-medical": "AssemblyAI universal-3-5-pro, domain medical-v1"
+  }
+}

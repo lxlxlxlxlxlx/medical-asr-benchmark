@@ -1,0 +1,9 @@
+model,samples,errors,negative_samples,negative_empty,negative_nonempty,synthetic_lexical,speech_controls_nonempty,digital_silence_empty,near_silence_empty,synthetic_noise_empty,recorded_noise_empty,speech_control_empty,digital_silence_total,near_silence_total,synthetic_noise_total,recorded_noise_total,speech_control_total
+medasr,84,0,80,79,1,0,4,5,6,45,23,0,5,6,45,24,4
+wav2vec2,84,0,80,77,3,0,4,5,6,45,21,0,5,6,45,24,4
+parakeet,84,0,80,80,0,0,4,5,6,45,24,0,5,6,45,24,4
+whisper,84,0,80,5,75,54,4,0,0,1,4,0,5,6,45,24,4
+qwen-0.6b,84,0,80,36,44,28,4,0,0,28,8,0,5,6,45,24,4
+qwen-1.7b,84,0,80,3,77,53,4,0,0,3,0,0,5,6,45,24,4
+granite,84,0,80,0,80,56,4,0,0,0,0,0,5,6,45,24,4
+nemotron,84,0,80,80,0,0,4,5,6,45,24,0,5,6,45,24,4

@@ -1,0 +1,396 @@
+[
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_1",
+    "seconds": 280.5899375,
+    "wav_sha256": "c4f8753e5288f4dc2dee64ac82ec7a0083dac37b665940aff950df80794d5ee0",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "3edf900f046bd613d29cef08b8eafa9affab1b4ca219cdc1325965c1a28aadcf",
+    "diagnostic_reference_sha256": "fcfcf1c6da983f2724210bfd87c1a78a19e9e7a99d5e465bf8a4fabd06cab82e"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_2",
+    "seconds": 315.6753125,
+    "wav_sha256": "e0b67f2a5d76dcf0517a138ff42d8d614dd6f55506e04eefde209fbf01d97422",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "73a9eddf7e490f10f3ea5388d30b8dc338b873a6d95cce25f423f439fa96f2ed",
+    "diagnostic_reference_sha256": "89ff3991aba7d64cc2baebaeaec7c2251b932bfa74c27f500dc5fb5bd1e968ab"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_3",
+    "seconds": 121.8583125,
+    "wav_sha256": "63beb7b0aece0bc3951f75f9075a1025d62040a62f6f92870dc18aa1b1b61ed6",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "546574c2a2dc7244c5e1789ee75e42c7913a133bec9848f27feae3e9aa297776",
+    "diagnostic_reference_sha256": "d106efd055b76301cf956c8d8bef7d6b66046856797ecbd9a8659f18e9998e7f"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_4",
+    "seconds": 232.5710625,
+    "wav_sha256": "73bd57622e55046b70b5b98a8af0b7f9a8e0d4cb2ff82abba44b0581bb4e7773",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "c624adf6a309059a2248631eeaeb2a272ee882d102406a38368bb96922687bdd",
+    "diagnostic_reference_sha256": "87e940ae4bcfda10b1330aee1aeef6b27bdbc8fb0a5fa1b049d71c4eefa516e6"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_5",
+    "seconds": 425.528875,
+    "wav_sha256": "6b5c8a09a6889476aa55773d4f20177f497304356407a685aa5ac85ccb2eb6a0",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "2a2ad7e599232cc0176f9d9d00b2b4f68adea5a7f0b760abe4dd963c9493da75",
+    "diagnostic_reference_sha256": "33b9402fe9036714316b707e09f332312a39c2057871b648f2188b5701572b3f"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_6",
+    "seconds": 115.0316875,
+    "wav_sha256": "40d11c2f93ea9aeb5623cae2eabbea827d1a15b9c8e0d9e843149b6ee2f5f494",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "01c139ddfbe9dac1a9b38939745dc55955567c061ea74c14b0de1120fbd3c996",
+    "diagnostic_reference_sha256": "2b65ff86692530dfa01ba2ed59b8b1c2a892372403d83f93d6ae7c99d46d8090"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_7",
+    "seconds": 166.835375,
+    "wav_sha256": "f1e928bb7127a11f3a575835ade96c828c4651ada377b29a14f83a2a52f1f572",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "321c54e92c2c18a712d4c3ec0292eef4c609d025d8b229e8c5019eb8f30a8366",
+    "diagnostic_reference_sha256": "7e42af1a6fe2c13ad12ce1aefa4e0dc9ce6fb55299696c057e08ce95a59555b8"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_8",
+    "seconds": 180.9066875,
+    "wav_sha256": "c62ec99dee5f1a744b4e234fb5f925e83844502578a89f9fe1f9319d7840cfdf",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "73254aa75043ac852524069f420bfb3ef76d6d95f60e07c194a88d3600e92e0a",
+    "diagnostic_reference_sha256": "663541b16d600a3f11cd4b6662661ad45080a89576a994ad5d242a1fe16092ce"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_9",
+    "seconds": 118.4853125,
+    "wav_sha256": "7239ac86b90bbe11d5ce9d1d9dcd8e5d4c08153d97cadb35f9d1570c16a20bb1",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "d19ab0f4b404fdddf457a0e3232dcb3eebccd45773a9f363d4f5d34957098c95",
+    "diagnostic_reference_sha256": "2b3032622b43122a3a569974c7ee9de536fe0979fb9736caf0d58fabf09c3921"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_11",
+    "seconds": 152.4993125,
+    "wav_sha256": "09119ef9e1185c5e83892214af420d5a637ee131a31eb7dfa61d5d15f9ff1b38",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "4ce7403d896b4865b08200eac50910a0613b62c58e8b50141453ca38115d08b6",
+    "diagnostic_reference_sha256": "788daafd805b571fccc16b6e612a9ace6959e07d6a175fe4cf7229b76a545973"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_12",
+    "seconds": 153.1641875,
+    "wav_sha256": "376a8146900b8f1f104b718930fdab75362fc8874f4d25d295ac88a19a073652",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "b797efecfe058988a7ab763e293e9690a8be6f6fcff96ca044ca1cbc7c7a28e5",
+    "diagnostic_reference_sha256": "0537a90d3982a1f6fa51385b3d45b24fa3a830f348e7a2432825c289bd9061fa"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_13",
+    "seconds": 145.6653125,
+    "wav_sha256": "f8e3de2c71a50df8865cca8eecef4bf70cc89569e26db88199da8a947d0ce3d0",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "ede9f2a222e811b43442df7b53b3737f2c4ba05b25ad711f9d01813e064ea17c",
+    "diagnostic_reference_sha256": "51e73a9fd65e29255fcad6ac599e95ad5ea095b1113726fdc12b73410e9e36d4"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_14",
+    "seconds": 156.767875,
+    "wav_sha256": "fb8549d360b01be158f964369e89391292c34f640f1bc0dd800d1f790f4595eb",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "5bd8979f1c15dd4d7bc4f36d1b5508b83850e400a7861759b375afed58af3589",
+    "diagnostic_reference_sha256": "765daabb39bb7bec2743fffa821fcf9bfb8cf4ab0472515ec4fb3909c5579047"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_15",
+    "seconds": 106.0083125,
+    "wav_sha256": "4880c5f4e09e9377bb9b4dda1a57415718a22d8bdb8c2bafc364a18364ea183a",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "4e7e537dc45cc8015095bc39a25f109475bee1608c0d40480e5a0499fc215cef",
+    "diagnostic_reference_sha256": "25a3aff8ea4c6f07e62018c2b3f2c97aa0376fde1d7c02e8c6683a14e5c32a2f"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_16",
+    "seconds": 110.445,
+    "wav_sha256": "fe7d0a512889159bb41391fbc57a4c798e4a4c17601ecfba97f9e439b15de3f2",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "4681e5e4007d1ee349074fb3ba7372dcc8b352ea17b2f14e453ea6c3eb9448ce",
+    "diagnostic_reference_sha256": "4e577fd6fa94163c8571e92192f602a22b4e760c08059713e84f219f53e440e8"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_17",
+    "seconds": 209.715875,
+    "wav_sha256": "306db5a684f5bb51aea3abff198ea4416b576fa8d940c89e98856d6e0f7edf0a",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "029f5a0c0eca762d700c605c126e45400563448858d6be2c27a86af25db92bff",
+    "diagnostic_reference_sha256": "ccb89d627c5bfe00227cf11dc44a6a00397d638d6bf52984344ef5eabb3dbae7"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_18",
+    "seconds": 186.4625625,
+    "wav_sha256": "b61843315810ef2773284825f8e0638f00cfb829016e778195671f1e9a58d8a2",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "f9f08faf902984e927962b4a92593b8fe20bfe5f6720206fa01d61bf0c580aca",
+    "diagnostic_reference_sha256": "a75d7bfa5c2a1f92f0251512f7fedbb39341b275a9cacc77ab9dc6742b51e5ee"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_19",
+    "seconds": 127.1094375,
+    "wav_sha256": "c1e94d89b75e3d74f22dc53e64f1152b4aff98fae65c345569e93211b4607536",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "9f810144639611a4692fb34772ee5d7413d4f2f35ca7dd931aadc0d1c40f4ba0",
+    "diagnostic_reference_sha256": "bd9a165472cb0104876dbdc415f95759658da11e7befa260fc59029fe675a637"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_20",
+    "seconds": 132.3164375,
+    "wav_sha256": "cd8e73d4e4ddc0e9fba6b67ffe07ebb2f27023ad91fb3ca6ca612ebf786afc07",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "b86c8d6aefbc46331423d701a7951a1ff2a8b4a88af619bb80a774cbf7665cf1",
+    "diagnostic_reference_sha256": "c7ebd16eac27af8d50ad0b0ddad93f5d21c36da0f0115e611b1926dffe28882e"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_21",
+    "seconds": 81.5726875,
+    "wav_sha256": "764d8a9125fbcd1dcf7b9590141d877693b9260b49347403626312ebad5c6616",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "d0e618b8f39309bbd8a228257ea96fa17f6ed2298b00b12e993072d01c3a10d1",
+    "diagnostic_reference_sha256": "1e5755b95b5dd53fce468d62471b2e93af60ac30419747b79ddfded4faf44185"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_22",
+    "seconds": 167.98475,
+    "wav_sha256": "0a68955da45829513f3fbde88b3fb8347f441a23ae1dfd418b2b890f910097f3",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "bb27c09159f4055d0843e9eab374afdb43bf77e5493f73ab093c5f9d7e278eab",
+    "diagnostic_reference_sha256": "b956f4445e5754f60bef5ce5fee1770cdd207d37b1e08903f31522697a5d2d1e"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_26",
+    "seconds": 65.4503125,
+    "wav_sha256": "70594f7a05176b10a8ba1b93f9a337cb8c7f094d5063899f41b8987f0d3e6e7a",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "8638a9e683142d7b3a20dbf7a798a7997c39bb7861ee479a757e3ba32ac88130",
+    "diagnostic_reference_sha256": "ff05e7148bbff5c20ffa88b9e7f5d4231ef74523873357873e8854dabf0aae02"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_28",
+    "seconds": 96.4210625,
+    "wav_sha256": "c06f56114e5258933b2b0277f11fc3d6b1859a59a58f1c1cc81fdbbc44b4bc58",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "b54980cdf412eaa1ddd69ac0009bd881d39b9baa6f4c60a7587deeca7c591f28",
+    "diagnostic_reference_sha256": "0351ed66ee9021d5973de28dbe8b58a4bccaba74ca4ec82d5af8940d59d67185"
+  },
+  {
+    "dataset": "med-dictate",
+    "id": "meddictate-sample_29",
+    "seconds": 99.738,
+    "wav_sha256": "f0fbcb097fb284c24dc1c30e7fbb9b9d7b1a3a52d66067da7ad376da08939013",
+    "source": "https://huggingface.co/datasets/corti/med-dictate/tree/2a840558d221b4f306c52419d58f93270ea599bb",
+    "primary_reference_sha256": "bdcf7be450f3bf6f6306a2f77aa0534654c4ba0905d887afffde5ae36a46c2ac",
+    "diagnostic_reference_sha256": "5c9f7c4daff3dcc10278e034d4a42a1c39fd7c153cf6c40742b98fed7a34477e"
+  },
+  {
+    "dataset": "core-im-podcast",
+    "id": "01_afib-stroke-prevention-watchman-doacs-and-the-champion-af-trial-beyond-journal-club-segment-wit",
+    "seconds": 1799.572125,
+    "source": "https://www.coreimpodcast.com/2026/10/28/afib-stroke-prevention-watchman-doacs-and-the-champion-af-trial-beyond-journal-club-segment-with-nejm-group/",
+    "source_mp3_sha256": "38df8b7c6908d49c58c6f245ff0ca6f770057407177713275f3730c72853d4a1",
+    "keep_intervals_seconds": [
+      [
+        145.93,
+        1945.5021
+      ]
+    ],
+    "wav_sha256": "c474971a6c24a325f8261e4594cc7a7e75d36b3cf28d69d4cf19537f105f279e",
+    "reference_file_sha256": "b1b0ffdf86a1c3cb8be00a34d799b9d6287f86c4357e8b70c14145139120ba2a",
+    "primary_reference_sha256": "7f2435ce8b0c6da519c6f910850fe9cf67efcbf7ba5a77a6dd9e5043754edf1a",
+    "diagnostic_reference_sha256": "49139fcf1dac14ecf5f539a4acecdcd6bb0efe8a940cedd564080431f552c62b"
+  },
+  {
+    "dataset": "core-im-podcast",
+    "id": "02_crc-screening-75-year-old-5-pearls-segment-part-3",
+    "seconds": 947.566875,
+    "source": "https://www.coreimpodcast.com/2026/10/21/crc-screening-75-year-old-5-pearls-segment-part-3/",
+    "source_mp3_sha256": "e2864457a0eff93056218d4359917ee4c62c05907b5cf6f296aa9b26de5a9905",
+    "keep_intervals_seconds": [
+      [
+        202.55,
+        1150.1169
+      ]
+    ],
+    "wav_sha256": "bb53422b8592b5fa8b2a8e3d07bbcb4be60a57fb48d7e77d345e4f2be5ecebc3",
+    "reference_file_sha256": "7e1d0429c2a9099da45ad42173d50ea814bd9d5bd1a9ca1a4c272aa777c3c52a",
+    "primary_reference_sha256": "560a76fe4818ebd48f21cb287241eaf49d9e5c3230e2529d93fade9ac24b26e1",
+    "diagnostic_reference_sha256": "c9f44239839d383403e1cbc7620155d6950785dc1f2d4d54ee1abeae6f116969"
+  },
+  {
+    "dataset": "core-im-podcast",
+    "id": "03_crc-screening-part-2",
+    "seconds": 1179.254625,
+    "source": "https://www.coreimpodcast.com/2026/10/08/crc-screening-part-2/",
+    "source_mp3_sha256": "a3bf1477c3b1a4a3a8eab4b4b17177ce5b31b9d515d49fd5f92b9e1e9441356e",
+    "keep_intervals_seconds": [
+      [
+        214.15,
+        1393.4046
+      ]
+    ],
+    "wav_sha256": "f33e89c2312e8e790cc20ac1276f163694d9457a4c4a56e203f330882b4c9d8a",
+    "reference_file_sha256": "ee98dc479456b6e1f676a6a83e54683e158eac6c5695169f5372a8bae1de3a43",
+    "primary_reference_sha256": "3ea014482ed04c3a5e8116d87006fb59d666a6a773fcbd827d33878d4bab597f",
+    "diagnostic_reference_sha256": "880cebd766fa11f45e6f286a5aa890d228e53772e6a08dd87b86fe421f99a107"
+  },
+  {
+    "dataset": "core-im-podcast",
+    "id": "04_updates-in-triglycerides",
+    "seconds": 1831.4836875,
+    "source": "https://www.coreimpodcast.com/2026/09/29/updates-in-triglycerides/",
+    "source_mp3_sha256": "bc97c73e4490fe5e854c85ba748ee2623f0a5dc75118f699fdbf6554b3bd3f24",
+    "keep_intervals_seconds": [
+      [
+        144.31,
+        1975.7937
+      ]
+    ],
+    "wav_sha256": "7d43fbede61c62162334b87163ba55dc65b877b85c1a99d5cc1208f15ead4dba",
+    "reference_file_sha256": "a091a7a7d64d621e2ff0a9cd9a92395ec1e97dd146a91c9ff7ace2b89d702f94",
+    "primary_reference_sha256": "f662d9611e346f9b396dd98610f08bfeaa954d7f84150906b98fb06bcad77950",
+    "diagnostic_reference_sha256": "0c9972bc1b9dd530923f650304bf85264f8d37d3a1d8b054522519ce842f5844"
+  },
+  {
+    "dataset": "core-im-podcast",
+    "id": "05_early-onset-crc-5-pearls-segment-part-1",
+    "seconds": 807.981625,
+    "source": "https://www.coreimpodcast.com/2026/09/23/early-onset-crc-5-pearls-segment-part-1/",
+    "source_mp3_sha256": "492cdd6420122c34e254b4a1329da9491f867ffb4eb16218f6baadd16af9967c",
+    "keep_intervals_seconds": [
+      [
+        175.69,
+        983.6716
+      ]
+    ],
+    "wav_sha256": "fca09c460cd2b07f77a1c40b721dcef980d587d0b174e4f78cb40a92a6508268",
+    "reference_file_sha256": "01e472e17d5b8b1c388d65d90f89106360a092dacc1468cc5d7656dda29bb54c",
+    "primary_reference_sha256": "2733ee87e6d7ac9ba853ba5635f22fa2e1aee0eb8bcf043fe0ab4bf66c2e44e8",
+    "diagnostic_reference_sha256": "af8b9a725a1c97e1b16bb024ea63adc3495b21cfd3723cd4204b310f7e83e002"
+  },
+  {
+    "dataset": "core-im-podcast",
+    "id": "06_treatment-for-alcohol-use-disorder-5-pearls-segment",
+    "seconds": 2128.868125,
+    "source": "https://www.coreimpodcast.com/2026/09/16/treatment-for-alcohol-use-disorder-5-pearls-segment/",
+    "source_mp3_sha256": "51a1b5bc765c27af3a2eb553c2e1b0d1c797a512dc6c345a3708c7984bc2b320",
+    "keep_intervals_seconds": [
+      [
+        120.37,
+        1271.35
+      ],
+      [
+        1399.49,
+        2377.3781
+      ]
+    ],
+    "wav_sha256": "c53cf96ebc51ddb46c60177073bb23c82269171d3735faa8eb831e56deb37011",
+    "reference_file_sha256": "74d7d5193437b0a3280efa251456033786d4287b308b5b17eaa848b13118cbf1",
+    "primary_reference_sha256": "ccba354609e8c478667264006db5370d648d788333ea2417cb099b80ffe4ec4b",
+    "diagnostic_reference_sha256": "9ab27c202499c4a030faeb763e313ca530f97d545f9f1c1dcf14bb6334e24214"
+  },
+  {
+    "dataset": "core-im-podcast",
+    "id": "07_at-the-bedside-clinician-grief",
+    "seconds": 2144.089375,
+    "source": "https://www.coreimpodcast.com/2026/09/08/at-the-bedside-clinician-grief/",
+    "source_mp3_sha256": "7348f0b3cf2a9c96157513925b3563b8bfad662d1ee55a7e313b21bd7ad8322f",
+    "keep_intervals_seconds": [
+      [
+        311.37,
+        2455.4594
+      ]
+    ],
+    "wav_sha256": "688e68342d7347a28a5195d72d7af9e56b805998948440b8c615da60b532bbd5",
+    "reference_file_sha256": "174b6d07311562b241b9de28b13c6518bc75ea68f81c741a92e753fe2bccff9f",
+    "primary_reference_sha256": "e2f744e4c47d0c8d6cdc0e20d3f3823a5718162a6d5379d7bdd690ab2baee218",
+    "diagnostic_reference_sha256": "a1e482f2666843ab64a1f5646468c7f07eab3906f5ef3d8184c299842707be37"
+  },
+  {
+    "dataset": "core-im-podcast",
+    "id": "08_gallbladder-biliary-testing-5-pearls-segment",
+    "seconds": 1924.366375,
+    "source": "https://www.coreimpodcast.com/2026/08/25/gallbladder-biliary-testing-5-pearls-segment/",
+    "source_mp3_sha256": "5667d858d17c204f43eb1dc81ebaa9c4df480cd06f0509b4e182bc0d5d7efb06",
+    "keep_intervals_seconds": [
+      [
+        260.77,
+        1749.71
+      ],
+      [
+        1815.77,
+        2251.1964
+      ]
+    ],
+    "wav_sha256": "ff41c3f4e7ba1382e6e4c51845a20e49a63362781c532aef2a93d251a1885654",
+    "reference_file_sha256": "a4fe11dc51d1e8ace8e2c3829914ba351b41a1bbbde6625ee7ae4172561980a7",
+    "primary_reference_sha256": "e31c83901b97ac021a0add242ff7ba6f3a9c7c78014938b323e0f71cddad9b12",
+    "diagnostic_reference_sha256": "723f929d2a8a72ff5645aff98ac830a8ae55cc30a870b765cd8cbdfcdf9a2d01"
+  },
+  {
+    "dataset": "core-im-podcast",
+    "id": "09_hypertension-cases-3-first-line-meds",
+    "seconds": 1942.1856875,
+    "source": "https://www.coreimpodcast.com/2026/07/28/hypertension-cases-3-first-line-meds/",
+    "source_mp3_sha256": "2d32f655b88f11eab96b7216c4a100cb53fed9182dcd82cc7bb1e363fcbc59dd",
+    "keep_intervals_seconds": [
+      [
+        144.07,
+        2086.2557
+      ]
+    ],
+    "wav_sha256": "724760130a97d374ee035ee96889e41dab0476c6c381979a6e970ae7a4959a00",
+    "reference_file_sha256": "003edcc90360efca0ea0f33eadbd0c76f13077e991ca7fe0de716059fab8b08d",
+    "primary_reference_sha256": "19cafef981dadecc491f58d6db61bdfa5b63391a88b91de900c07dcf77afda5e",
+    "diagnostic_reference_sha256": "7ffa13172335d51a1eeeae9538dec41ef258fc225f94bd33a90102fba84e4397"
+  },
+  {
+    "dataset": "core-im-podcast",
+    "id": "10_top-10-highlights-on-the-new-lipid-guidelines",
+    "seconds": 1344.530625,
+    "source": "https://www.coreimpodcast.com/2026/07/15/top-10-highlights-on-the-new-lipid-guidelines/",
+    "source_mp3_sha256": "e12b1c6334d5a95b71b2955550243a435a65108a5d0d2b3cbb68240fbbf74f8a",
+    "keep_intervals_seconds": [
+      [
+        198.49,
+        1543.0206
+      ]
+    ],
+    "wav_sha256": "94760ac5b6bfd81f70cdac8fb7e53fadff71ced20dea65ddd2f523be86807f04",
+    "reference_file_sha256": "8d0f1a981e6dbfbd9e3172487a4b108fc6fd89b99a2be57901f5825f022e5033",
+    "primary_reference_sha256": "a5b8c9ed361b631eb7692e94773f551cac27a52ada50486148ac1ff5fb39316d",
+    "diagnostic_reference_sha256": "6047ea343f037a00d06c138464025751f8db1261d5070d7b9f0bae59677c0dae"
+  }
+]
