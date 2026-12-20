@@ -1,5 +1,10 @@
 # Medical ASR Benchmark
 
+- **Problem:** Published word error rates rarely show how a recognizer handles medical dictation, or how it behaves under load.
+- **Method:** Run 16 systems on the same 34 recordings, score them against one reference protocol, and load-test eight local systems on a single GPU.
+- **Main result:** The lowest primary WER was 6.59% on dictation (MAI-Transcribe-2) and 4.22% on podcasts (Azure LLM Speech). Scoring rules alone moved one system from 26.13% to 4.03% on dictation.
+- **Try it:** `python3 leaderboard.py` [rebuilds the WER tables](#reproduce-the-wer-results) offline from the recording-level scores.
+
 How accurately do speech recognizers transcribe medical dictation and long-form discussion, and how quickly can they return a complete transcript under load? We evaluated **16 ASR systems** (11 local and 5 cloud) on **34 English recordings** totaling **333.31 minutes per system**. Each system transcribed the same 24 dictations and 10 podcast episodes, yielding 544 recording-level evaluations.
 
 ## Latency, throughput and GPU memory
